@@ -1,0 +1,1 @@
+npx npm-run-all --parallel type:check format:check "lint -- --max-warnings 0"

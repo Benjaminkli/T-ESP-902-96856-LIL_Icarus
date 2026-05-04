@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ferrflow.com/schema/ferrflow.json",
+  "workspace": {
+    "forge": "gitlab",
+    "tagTemplate": "v{version}",
+    "skipCi": false,
+    "branches": [
+      { "name": "main", "channel": false },
+      { "name": "feat/*", "channel": "dev" }
+    ]
+  },
+  "package": [
+    {
+      "name": "web",
+      "path": ".",
+      "changelog": "CHANGELOG.md",
+      "sharedPaths": ["src/"],
+      "versionedFiles": [
+        { "path": "package.json", "format": "json" }
+      ]
+    }
+  ]
+}

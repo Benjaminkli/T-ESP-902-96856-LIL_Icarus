@@ -1,0 +1,180 @@
+{
+  "index": {
+    "title": "Mes Équipes",
+    "description": "Gérez vos équipes et collaborez avec vos collègues",
+    "createTeam": "Créer une Équipe",
+    "teamCard": {
+      "members": "{{count}} membre",
+      "members_other": "{{count}} membres"
+    },
+    "empty": {
+      "title": "Pas encore d'équipes",
+      "description": "Vous n'avez pas encore créé d'équipes. Commencez par créer une nouvelle équipe pour collaborer avec vos collègues."
+    }
+  },
+  "show": {
+    "tabs": {
+      "members": "Membres",
+      "companies": "Entreprises",
+      "invitations": "Invitations"
+    },
+    "companies": {
+      "empty": "Aucune entreprise dans cette équipe pour l'instant.",
+      "add": "Ajouter une entreprise",
+      "actions": {
+        "edit": "Modifier",
+        "delete": "Supprimer"
+      },
+      "formDialog": {
+        "createTitle": "Ajouter une entreprise",
+        "editTitle": "Modifier l'entreprise",
+        "editDescription": "Mettre à jour les informations de {{name}}."
+      },
+      "deleteDialog": {
+        "title": "Supprimer l'entreprise",
+        "description": "Êtes-vous sûr de vouloir supprimer {{name}} ? Cette action est irréversible.",
+        "confirm": "Supprimer",
+        "cancel": "Annuler",
+        "toast": {
+          "success": "Entreprise supprimée avec succès",
+          "error": "Échec de la suppression de l'entreprise. Veuillez réessayer."
+        }
+      }
+    },
+    "invitations": {
+      "empty": "Aucune invitation pour cette équipe pour l'instant.",
+      "add": "Nouvelle invitation",
+      "usageCount": "{{used}} / {{max}} utilisations",
+      "status": {
+        "noExpiration": "Sans expiration",
+        "expiresAt": "Expire le {{date}}",
+        "expiredAt": "Expiré le {{date}}",
+        "fullyUsed": "Entièrement utilisé",
+        "canceled": "Annulé"
+      },
+      "toast": {
+        "copied": "Lien d'invitation copié !",
+        "canceled": "Invitation annulée avec succès",
+        "cancelError": "Échec de l'annulation. Veuillez réessayer."
+      },
+      "createDialog": {
+        "title": "Nouvelle invitation",
+        "fields": {
+          "maxUses": {
+            "label": "Nombre d'utilisations max",
+            "placeholder": "ex. 10"
+          },
+          "expiresAt": {
+            "label": "Date d'expiration",
+            "placeholder": "Choisir une date",
+            "hint": "Laisser vide pour aucune expiration"
+          }
+        },
+        "actions": {
+          "create": "Créer",
+          "cancel": "Annuler"
+        },
+        "toast": {
+          "success": "Invitation créée avec succès",
+          "error": "Échec de la création. Veuillez réessayer."
+        }
+      }
+    },
+    "members": {
+      "empty": "Aucun membre dans cette équipe pour l'instant.",
+      "unknownMember": "Membre inconnu",
+      "actions": {
+        "changeRole": "Changer le rôle",
+        "removeMember": "Retirer le membre"
+      },
+      "removeMember": {
+        "title": "Retirer le membre",
+        "description": "Êtes-vous sûr de vouloir retirer {{name}} de cette équipe ? Cette action est irréversible.",
+        "confirm": "Retirer",
+        "cancel": "Annuler",
+        "toast": {
+          "success": "Membre retiré avec succès",
+          "error": "Échec du retrait du membre. Veuillez réessayer."
+        }
+      },
+      "updateRole": {
+        "title": "Changer le rôle",
+        "description": "Modifier le rôle de {{name}} dans cette équipe.",
+        "submit": "Enregistrer",
+        "toast": {
+          "success": "Rôle mis à jour avec succès",
+          "error": "Échec de la mise à jour du rôle. Veuillez réessayer."
+        }
+      }
+    }
+  },
+  "companyName": "Nom de l'entreprise",
+  "companyNamePlaceholder": "Entrez le nom de l'entreprise",
+  "siret": "SIRET",
+  "siretPlaceholder": "Entrez le numéro SIRET",
+  "siretHint": "Le SIRET est un numéro d'identification à 14 chiffres",
+  "description": "Description",
+  "companyDescriptionPlaceholder": "Entrez une description (optionnel)",
+  "createCompany": "Créer l'entreprise",
+  "memberRoles": {
+    "owner": "Propriétaire",
+    "moderator": "Modérateur",
+    "member": "Membre",
+    "client": "Client",
+    "descriptions": {
+      "moderator": "Peut gérer les membres et le contenu, mais ne peut pas supprimer l'équipe.",
+      "member": "Accès standard aux ressources et projets de l'équipe.",
+      "client": "Accès en lecture seule aux livrables partagés."
+    }
+  },
+  "shared": {
+    "teamForm": {
+      "title": {
+        "create": "Créer une Équipe",
+        "edit": "Modifier l'Équipe"
+      },
+      "form": {
+        "fields": {
+          "name": {
+            "label": "Nom de l'Équipe",
+            "placeholder": "Entrez le nom de l'équipe"
+          },
+          "description": {
+            "label": "Description de l'Équipe",
+            "placeholder": "Entrez la description de l'équipe"
+          }
+        }
+      },
+      "actions": {
+        "create": "Créer",
+        "save": "Enregistrer"
+      },
+      "toast": {
+        "createSuccess": "Équipe créée avec succès",
+        "updateSuccess": "Équipe mise à jour avec succès",
+        "error": "Une erreur est survenue. Veuillez réessayer."
+      }
+    }
+  },
+  "joinTeam": {
+    "loading": {
+      "title": "Rejoindre une Équipe",
+      "description": "Veuillez patienter pendant que nous traitons votre invitation..."
+    },
+    "success": {
+      "title": "Équipe Rejointe avec Succès",
+      "description": "Vous êtes maintenant membre de cette équipe. Redirection vers vos équipes..."
+    },
+    "error": {
+      "title": "Impossible de Rejoindre l'Équipe",
+      "description": "Une erreur s'est produite lors du traitement de votre invitation. Veuillez réessayer ou contacter le support.",
+      "invalidToken": "Lien d'Invitation Invalide"
+    },
+    "backToTeams": "Retour aux Équipes"
+  },
+  "teamNotFound": {
+    "title": "Équipe Non Trouvée",
+    "description": "L'équipe que vous recherchez n'existe pas ou a été supprimée.",
+    "backToTeams": "Retour aux Équipes"
+  }
+}

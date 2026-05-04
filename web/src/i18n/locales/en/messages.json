@@ -1,0 +1,42 @@
+{
+  "loading": {
+    "savingChanges": "Saving changes...",
+    "creatingTeam": "Creating team...",
+    "deletingTeam": "Deleting team...",
+    "removingMember": "Removing member...",
+    "updatingRole": "Updating role...",
+    "creatingCompany": "Creating company...",
+    "deletingCompany": "Deleting company...",
+    "creatingInvitation": "Creating invitation...",
+    "cancellingInvitation": "Cancelling invitation..."
+  },
+  "success": {
+    "resetPassword": "Password reset successfully!",
+    "teamCreated": "Team created successfully!",
+    "teamUpdated": "Team updated successfully!",
+    "teamDeleted": "Team deleted successfully!",
+    "memberRemoved": "Member removed successfully!",
+    "memberRoleUpdated": "Member role updated successfully!",
+    "companyCreated": "Company created successfully!",
+    "companyUpdated": "Company updated successfully!",
+    "companyDeleted": "Company deleted successfully!",
+    "invitationCreated": "Invitation created successfully!",
+    "invitationCancelled": "Invitation cancelled successfully!"
+  },
+  "error": {
+    "validToken": "This password reset link is invalid or has expired.",
+    "invalidToken": "This email verification link is invalid or has expired.",
+    "confirmEmailFailed": "Failed to verify your email. Please try again.",
+    "resetPasswordFailed": "Failed to reset password. Please try again.",
+    "teamCreationFailed": "Failed to create team. Please try again.",
+    "teamUpdateFailed": "Failed to update team. Please try again.",
+    "teamDeletionFailed": "Failed to delete team. Please try again.",
+    "memberRemovalFailed": "Failed to remove member. Please try again.",
+    "memberRoleUpdateFailed": "Failed to update member role. Please try again.",
+    "companyCreationFailed": "Failed to create company. Please try again.",
+    "companyUpdateFailed": "Failed to update company. Please try again.",
+    "companyDeletionFailed": "Failed to delete company. Please try again.",
+    "invitationCreationFailed": "Failed to create invitation. Please try again.",
+    "invitationCancellationFailed": "Failed to cancel invitation. Please try again."
+  }
+}

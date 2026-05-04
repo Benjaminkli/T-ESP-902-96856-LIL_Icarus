@@ -1,0 +1,206 @@
+{
+  "index": {
+    "title": "My Teams",
+    "description": "Manage your teams and collaborate with your colleagues",
+    "createTeam": "Create Team",
+    "teamCard": {
+      "members": "{{count}} member",
+      "members_other": "{{count}} members"
+    },
+    "empty": {
+      "title": "No teams yet",
+      "description": "You haven't created any teams yet. Start by creating a new team to collaborate with your colleagues."
+    }
+  },
+  "show": {
+    "tabs": {
+      "members": "Members",
+      "companies": "Companies",
+      "invitations": "Invitations"
+    },
+    "companies": {
+      "empty": "No companies in this team yet.",
+      "add": "Add Company",
+      "actions": {
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "formDialog": {
+        "createTitle": "Add Company",
+        "editTitle": "Edit Company",
+        "editDescription": "Update the details for {{name}}.",
+        "fields": {
+          "name": {
+            "label": "Company Name",
+            "placeholder": "Enter company name"
+          },
+          "siret": {
+            "label": "SIRET",
+            "placeholder": "Enter SIRET number",
+            "hint": "The SIRET is a 14-digit identification number"
+          },
+          "description": {
+            "label": "Description",
+            "placeholder": "Enter a description (optional)"
+          }
+        },
+        "actions": {
+          "create": "Create",
+          "save": "Save",
+          "cancel": "Cancel"
+        },
+        "toast": {
+          "createSuccess": "Company created successfully",
+          "updateSuccess": "Company updated successfully",
+          "error": "An error occurred. Please try again."
+        }
+      },
+      "deleteDialog": {
+        "title": "Delete Company",
+        "description": "Are you sure you want to delete {{name}}? This action cannot be undone.",
+        "confirm": "Delete",
+        "cancel": "Cancel",
+        "toast": {
+          "success": "Company deleted successfully",
+          "error": "Failed to delete company. Please try again."
+        }
+      }
+    },
+    "invitations": {
+      "empty": "No invitations for this team yet.",
+      "add": "New Invitation",
+      "usageCount": "{{used}} / {{max}} uses",
+      "status": {
+        "noExpiration": "No expiration",
+        "expiresAt": "Expires {{date}}",
+        "expiredAt": "Expired {{date}}",
+        "fullyUsed": "Fully used",
+        "canceled": "Canceled"
+      },
+      "toast": {
+        "copied": "Invitation link copied!",
+        "canceled": "Invitation canceled successfully",
+        "cancelError": "Failed to cancel invitation. Please try again."
+      },
+      "createDialog": {
+        "title": "New Invitation",
+        "fields": {
+          "maxUses": {
+            "label": "Max uses",
+            "placeholder": "e.g. 10"
+          },
+          "expiresAt": {
+            "label": "Expiration date",
+            "placeholder": "Pick a date",
+            "hint": "Leave empty for no expiration"
+          }
+        },
+        "actions": {
+          "create": "Create",
+          "cancel": "Cancel"
+        },
+        "toast": {
+          "success": "Invitation created successfully",
+          "error": "Failed to create invitation. Please try again."
+        }
+      }
+    },
+    "members": {
+      "empty": "No members in this team yet.",
+      "unknownMember": "Unknown member",
+      "actions": {
+        "changeRole": "Change Role",
+        "removeMember": "Remove Member"
+      },
+      "removeMember": {
+        "title": "Remove Member",
+        "description": "Are you sure you want to remove {{name}} from this team? This action cannot be undone.",
+        "confirm": "Remove",
+        "cancel": "Cancel",
+        "toast": {
+          "success": "Member removed successfully",
+          "error": "Failed to remove member. Please try again."
+        }
+      },
+      "updateRole": {
+        "title": "Change Role",
+        "description": "Change the role of {{name}} in this team.",
+        "submit": "Save",
+        "close": "Cancel",
+        "toast": {
+          "success": "Role updated successfully",
+          "error": "Failed to update role. Please try again."
+        }
+      }
+    }
+  },
+  "companyName": "Company Name",
+  "companyNamePlaceholder": "Enter company name",
+  "siret": "SIRET",
+  "siretPlaceholder": "Enter SIRET number",
+  "siretHint": "The SIRET is a 14-digit identification number",
+  "description": "Description",
+  "companyDescriptionPlaceholder": "Enter a description (optional)",
+  "createCompany": "Create Company",
+  "memberRoles": {
+    "owner": "Owner",
+    "moderator": "Moderator",
+    "member": "Member",
+    "client": "Client",
+    "descriptions": {
+      "moderator": "Can manage members and content, but cannot delete the team.",
+      "member": "Standard access to team resources and projects.",
+      "client": "Read-only access to shared deliverables."
+    }
+  },
+  "shared": {
+    "teamForm": {
+      "title": {
+        "create": "Create Team",
+        "edit": "Edit Team"
+      },
+      "form": {
+        "fields": {
+          "name": {
+            "label": "Team Name",
+            "placeholder": "Enter team name"
+          },
+          "description": {
+            "label": "Team Description",
+            "placeholder": "Enter team description"
+          }
+        }
+      },
+      "actions": {
+        "create": "Create",
+        "save": "Save"
+      },
+      "toast": {
+        "createSuccess": "Team created successfully",
+        "updateSuccess": "Team updated successfully",
+        "error": "An error occurred. Please try again."
+      }
+    }
+  },
+  "joinTeam": {
+    "loading": {
+      "title": "Joining Team",
+      "description": "Please wait while we process your invitation..."
+    },
+    "success": {
+      "title": "Successfully Joined Team",
+      "description": "You are now a member of this team. Redirecting to your teams..."
+    },
+    "error": {
+      "title": "Unable to Join Team",
+      "description": "There was an error processing your invitation. Please try again or contact support.",
+      "invalidToken": "Invalid Invitation Link"
+    },
+    "backToTeams": "Back to Teams"
+  },
+  "teamNotFound": {
+    "title": "Team Not Found",
+    "description": "The team you are looking for does not exist or has been deleted.",
+    "backToTeams": "Back to Teams"
+  }
+}

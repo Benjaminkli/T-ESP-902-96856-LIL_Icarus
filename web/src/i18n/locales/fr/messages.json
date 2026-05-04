@@ -1,0 +1,42 @@
+{
+  "loading": {
+    "savingChanges": "Enregistrement des modifications...",
+    "creatingTeam": "Création de l'équipe...",
+    "deletingTeam": "Suppression de l'équipe...",
+    "removingMember": "Retrait du membre...",
+    "updatingRole": "Mise à jour du rôle...",
+    "creatingCompany": "Création de l'entreprise...",
+    "deletingCompany": "Suppression de l'entreprise...",
+    "creatingInvitation": "Création de l'invitation...",
+    "cancellingInvitation": "Annulation de l'invitation..."
+  },
+  "success": {
+    "resetPassword": "Mot de passe réinitialisé avec succès !",
+    "teamCreated": "Équipe créée avec succès !",
+    "teamUpdated": "Équipe mise à jour avec succès !",
+    "teamDeleted": "Équipe supprimée avec succès !",
+    "memberRemoved": "Membre retiré avec succès !",
+    "memberRoleUpdated": "Rôle du membre mis à jour avec succès !",
+    "companyCreated": "Entreprise créée avec succès !",
+    "companyUpdated": "Entreprise mise à jour avec succès !",
+    "companyDeleted": "Entreprise supprimée avec succès !",
+    "invitationCreated": "Invitation créée avec succès !",
+    "invitationCancelled": "Invitation annulée avec succès !"
+  },
+  "error": {
+    "validToken": "Ce lien de réinitialisation est invalide ou a expiré.",
+    "invalidToken": "Ce lien de vérification d'email est invalide ou a expiré.",
+    "confirmEmailFailed": "Échec de la vérification de votre email. Veuillez réessayer.",
+    "resetPasswordFailed": "Échec de la réinitialisation. Veuillez réessayer.",
+    "teamCreationFailed": "Échec de la création de l'équipe. Veuillez réessayer.",
+    "teamUpdateFailed": "Échec de la mise à jour de l'équipe. Veuillez réessayer.",
+    "teamDeletionFailed": "Échec de la suppression de l'équipe. Veuillez réessayer.",
+    "memberRemovalFailed": "Échec du retrait du membre. Veuillez réessayer.",
+    "memberRoleUpdateFailed": "Échec de la mise à jour du rôle. Veuillez réessayer.",
+    "companyCreationFailed": "Échec de la création de l'entreprise. Veuillez réessayer.",
+    "companyUpdateFailed": "Échec de la mise à jour de l'entreprise. Veuillez réessayer.",
+    "companyDeletionFailed": "Échec de la suppression de l'entreprise. Veuillez réessayer.",
+    "invitationCreationFailed": "Échec de la création de l'invitation. Veuillez réessayer.",
+    "invitationCancellationFailed": "Échec de l'annulation de l'invitation. Veuillez réessayer."
+  }
+}
